@@ -1,12 +1,13 @@
 # IITK Hackathon
 
 Our work for the IITK hackathon: the two online-round submissions that got us
-selected, and our solution from the first round of the hackathon itself. Each
-directory has its own README.
+selected, and our solutions from the hackathon itself. Each directory has its
+own README.
 
 | stage | directory | problem | status |
 | --- | --- | --- | --- |
 | Hackathon, round one | [`Round-one/`](Round-one/) | **Identifying hidden models from API timing** | main + bonus solved |
+| Hackathon, round two | [`round-two/`](round-two/) | **Tell-Tale Clock: class-label leakage through timing** | main + bonus solved |
 | Online round | [`PS-1/`](PS-1/) | **Backdoor detection from hardware performance counters** | complete |
 | Online round | [`PS-2/`](PS-2/) | **Black-box adversarial attack on a CNN** | complete |
 
@@ -24,6 +25,30 @@ match.
 The checker accepted both the main and the bonus answer. See
 [`Round-one/README.md`](Round-one/README.md) for the method and
 [`Round-one/iitkgpps1.ipynb`](Round-one/iitkgpps1.ipynb) for the notebook.
+
+## Hackathon: round two
+
+**Tell-Tale Clock.** PhotoTag sorts photos into 10 labels, then does extra
+work that depends on the label, so its response time gives the label away. We
+built a timing template for each label from example photos with known labels,
+then used the templates to recover the labels of 40 secret photos. The labels
+decode to a 20-letter message, which is the flag.
+
+| | |
+| --- | --- |
+| Known photos labelled correctly from time alone | **100 of 100**, checked before decoding the secrets |
+| Secret labels recovered | 40 of 40 |
+| Measured on | Tesla T4, Google Colab |
+| Bonus | solved, 40 of 40 labels recovered |
+
+For the bonus, NimbleMind's "timing protection" update made requests slower,
+but the label still leaked: 1,000 rounds of timing recovered a second user's
+40 labels.
+
+The flags are left out of the READMEs on purpose. See
+[`round-two/README.md`](round-two/README.md) for the method and
+[`round-two/tell-tale-clock.ipynb`](round-two/tell-tale-clock.ipynb) for the
+notebook.
 
 ## Online round
 
