@@ -45,7 +45,7 @@ For the bonus, NimbleMind's "timing protection" update made requests slower,
 but the label still leaked: 1,000 rounds of timing recovered a second user's
 40 labels.
 
-The flags are left out of the READMEs on purpose. See
+The flags are left out while the round is still running. See
 [`round-two/README.md`](round-two/README.md) for the method and
 [`round-two/tell-tale-clock.ipynb`](round-two/tell-tale-clock.ipynb) for the
 notebook.

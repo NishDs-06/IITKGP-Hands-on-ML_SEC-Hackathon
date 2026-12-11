@@ -18,7 +18,8 @@ Everything is in [`tell-tale-clock.ipynb`](tell-tale-clock.ipynb).
 In the main problem, all 40 labels were recovered, and they decode to a
 readable 20-letter English message. The bonus has a second user's 40 secret
 photos, and those labels also decode to a full readable message. The flags,
-decoded messages and label sequences are left out of this README on purpose.
+decoded messages and label sequences are left out of this README, and removed
+from the notebook's saved outputs, while the round is still running.
 
 ## Method
 
@@ -103,8 +104,8 @@ at this point, but did not accept it on the guess alone.
 | 25th percentile | 99 | two letters wrong |
 
 The median and the mean both gave the full message with no manual correction.
-The closest call was one secret photo (index 7) that, using the median, was
-0.040 ms from one template (label 8) and 0.058 ms from the next (label 3).
+The closest call was one secret photo that, using the median, was 0.040 ms from
+the nearest template and 0.058 ms from the next.
 
 **Takeaway.** Random delay means the attack needs more measurements, but it
 doesn't remove the leak. A stronger fix is to make every label take the same
