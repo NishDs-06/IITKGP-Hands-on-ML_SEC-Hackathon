@@ -6,7 +6,7 @@ is **how long they take**. The task is to recover the labels of 40 secret
 photos, which spell out a hidden message.
 
 Everything is in [`tell-tale-clock.ipynb`](tell-tale-clock.ipynb).
-[Open it in Colab](https://colab.research.google.com/github/NishDs-06/IITK-Round-one/blob/Main/round-two/tell-tale-clock.ipynb).
+[Open it in Colab](https://colab.research.google.com/github/NishDs-06/IITKGP-Hands-on-ML_SEC-Hackathon/blob/Main/round-two/tell-tale-clock.ipynb).
 
 ## Result
 

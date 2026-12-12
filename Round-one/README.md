@@ -6,7 +6,7 @@ respond**. The task is to name the model behind each one, plus a sixth bonus
 API that is "set up differently".
 
 Everything is in [`iitkgpps1.ipynb`](iitkgpps1.ipynb).
-[Open it in Colab](https://colab.research.google.com/github/NishDs-06/IITK-Round-one/blob/Main/Round-one/iitkgpps1.ipynb).
+[Open it in Colab](https://colab.research.google.com/github/NishDs-06/IITKGP-Hands-on-ML_SEC-Hackathon/blob/Main/Round-one/iitkgpps1.ipynb).
 
 ## Result
 

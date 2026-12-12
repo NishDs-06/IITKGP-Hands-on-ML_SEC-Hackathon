@@ -1,6 +1,6 @@
-# IITK Hackathon
+# IIT KGP Hackathon
 
-Our work for the IITK hackathon: the two online-round submissions that got us
+Our work for the IIT KGP hackathon: the two online-round submissions that got us
 selected, and our solutions from the hackathon itself. Each directory has its
 own README.
 

@@ -6,6 +6,7 @@ to work out which model is behind each API.
 
 Everything is in
 [`fingerprints-in-the-noise.ipynb`](fingerprints-in-the-noise.ipynb).
+[Open it in Colab](https://colab.research.google.com/github/NishDs-06/IITKGP-Hands-on-ML_SEC-Hackathon/blob/Main/round-three/fingerprints-in-the-noise.ipynb).
 
 ## Result
 
@@ -103,8 +104,10 @@ while every other set stayed at or below 0.01. Its clean error was 0.03. The
 weaker pattern still pointed clearly to one candidate, and the checker
 confirmed it.
 
-**Takeaway.** Changing a stolen model's training or adding a clean-up step
-weakens the fingerprint but doesn't remove it.
+**Takeaway.** We don't know exactly what NimbleMind changed in the customised
+API. Its fingerprint was weaker, with about half the usual fooling rate on its
+parent's set, but it was still clear enough to identify. This is one result
+from one session, not a general rule.
 
 ## Running it
 
