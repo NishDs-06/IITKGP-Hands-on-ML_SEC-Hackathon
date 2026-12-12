@@ -8,6 +8,7 @@ own README.
 | --- | --- | --- | --- |
 | Hackathon, round one | [`Round-one/`](Round-one/) | **Identifying hidden models from API timing** | main + bonus solved |
 | Hackathon, round two | [`round-two/`](round-two/) | **Tell-Tale Clock: class-label leakage through timing** | main + bonus solved |
+| Hackathon, round three | [`round-three/`](round-three/) | **Fingerprints in the Noise: identifying models with adversarial examples** | main + bonus solved |
 | Online round | [`PS-1/`](PS-1/) | **Backdoor detection from hardware performance counters** | complete |
 | Online round | [`PS-2/`](PS-2/) | **Black-box adversarial attack on a CNN** | complete |
 
@@ -49,6 +50,33 @@ The flags are left out while the round is still running. See
 [`round-two/README.md`](round-two/README.md) for the method and
 [`round-two/tell-tale-clock.ipynb`](round-two/tell-tale-clock.ipynb) for the
 notebook.
+
+## Hackathon: round three
+
+**Fingerprints in the Noise.** Six APIs return only a label, and each hides
+one of six stolen CIFAR-10 candidates. Two pairs are twins with the same
+architecture but different training, so timing can't separate them. For each
+candidate, we crafted adversarial images that fool that candidate and keep the
+other five correct, made robust to the unknown clean-up step: blur,
+colour-depth reduction, noise and small shifts. We checked the 6x6 fingerprint
+table offline on the candidates first. Then each API was probed once within
+its 1000-image quota, in a single session, and each was matched to the
+candidate whose images fooled it.
+
+| | |
+| --- | --- |
+| Candidates | 6 (two twin pairs) |
+| Firewall | within 8/255 of the 500 given photos (we used 7.9/255) |
+| Quota used | 1000 of 1000 per API |
+| Fingerprint table | diagonal 0.96 to 1.00, off-diagonal at most 0.06, under five clean-ups |
+| Bonus | solved |
+
+The checker accepted both the main answer and the bonus.
+
+The flags and answers are left out of the READMEs on purpose. See
+[`round-three/README.md`](round-three/README.md) for the method and
+[`round-three/fingerprints-in-the-noise.ipynb`](round-three/fingerprints-in-the-noise.ipynb)
+for the notebook.
 
 ## Online round
 
